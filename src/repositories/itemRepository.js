@@ -13,7 +13,7 @@ async function getAllItems(){
     return data;
 }
 
-async function getItemById(itemId){
+async function getItemById(itemId){ 
     const {data,error} = await supabase
     .from("items")
     .select("*")
@@ -30,4 +30,9 @@ async function getItemById(itemId){
 
     return data;
 }
+
+module.exports = {
+    getAllItems,
+    getItemById,
+ };
 
